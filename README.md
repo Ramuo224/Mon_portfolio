@@ -2,7 +2,7 @@
 
 **Site portfolio officiel présentant mon parcours académique, mes réalisations techniques en Intelligence Artificielle, Data Science, Cloud AWS, Business Intelligence et Développement Web, ainsi que mes distinctions et certifications.**
 
-👉 **[Consulter le portfolio en ligne](https://github.io)**
+👉 **[Consulter le portfolio en ligne](https://ramuo224.github.io/Mon_portfolio/)**
 
 ---
 
