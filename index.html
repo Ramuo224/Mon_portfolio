@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oumar Keïta — Portfolio | Data Science, IA et Cloud</title>
+  <meta name="description" content="Portfolio d'Oumar Keïta, étudiant en L2 Intelligence Artificielle Appliquée à Dakar. Data science, cloud AWS, applications web, hackathon DIT et bootcamp GalsenAI.">
+  <meta name="author" content="Oumar Keïta">
+  <meta name="theme-color" content="#f4f7f8">
+  <meta property="og:title" content="Oumar Keïta — Portfolio">
+  <meta property="og:description" content="Étudiant en L2 IA Appliquée à Dakar. Data science, cloud AWS et applications web.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_SN">
+  <meta property="og:image" content="Image/Photo_profil_oumar.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,650&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <a class="brand" href="#accueil">
+      <span class="brand__mark" aria-hidden="true">OK</span>
+      <span class="brand__name">Oumar Keïta</span>
+    </a>
+    <nav id="navigation" class="site-nav" aria-label="Sections du portfolio">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#distinctions">Distinctions</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#certificats">Certificats</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button id="theme-toggle" class="icon-button" type="button" aria-label="Changer de thème">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 3.2a8.8 8.8 0 1 0 6.3 13.6A8 8 0 0 1 14.5 3.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.2v1.8M12 19v1.8M3.2 12H5M19 12h1.8M5.6 5.6l1.3 1.3M17.1 17.1l1.3 1.3M18.4 5.6l-1.3 1.3M6.9 17.1l-1.3 1.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <button id="menu-toggle" class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
+        <span class="visually-hidden">Ouvrir le menu</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section id="accueil" class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow">Dakar, Sénégal</p>
+        <h1 id="hero-title">Oumar Keïta</h1>
+        <p class="lede">Étudiant en L2 Intelligence Artificielle Appliquée (Swiss UMEF University) · Data Science, Cloud AWS &amp; Développement d'Applications</p>
+        <div class="hero__actions">
+          <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+          <a class="btn btn-line" href="https://wa.me/224669595903" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="icon-button" href="https://github.com/Ramuo224" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .6A11.4 11.4 0 0 0 8.2 22.8c.57.1.78-.25.78-.55v-1.93c-3.18.7-3.85-1.36-3.85-1.36-.52-1.3-1.27-1.65-1.27-1.65-1.04-.7.08-.69.08-.69 1.15.08 1.76 1.18 1.76 1.18 1.02 1.74 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.54-.29-5.21-1.27-5.21-5.64 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a10.9 10.9 0 0 1 5.74 0c2.19-1.48 3.15-1.17 3.15-1.17.62 1.58.23 2.75.11 3.04.74.8 1.18 1.82 1.18 3.07 0 4.38-2.68 5.34-5.23 5.63.41.35.78 1.05.78 2.12v3.14c0 .3.2.66.79.55A11.4 11.4 0 0 0 12 .6z"/></svg>
+          </a>
+          <a class="icon-button" href="https://www.linkedin.com/in/oumar-keita-566a64339/" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.7 3.2A2.2 2.2 0 1 0 4.7 7.6 2.2 2.2 0 0 0 4.7 3.2zM2.8 8.8h3.8V21H2.8zM9.3 8.8h3.6v1.67h.05c.5-.95 1.74-1.95 3.58-1.95 3.83 0 4.54 2.52 4.54 5.8V21h-3.8v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.07 1.4-2.07 2.85V21H9.3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="Image/Photo_profil_oumar.jpeg" width="928" height="1011" alt="Portrait d'Oumar Keïta, en costume bleu, souriant." fetchpriority="high" decoding="async">
+      </figure>
+    </section>
+
+    <section id="a-propos" class="section" aria-labelledby="about-title">
+      <div class="section__intro reveal">
+        <p class="eyebrow">01</p>
+        <h2 id="about-title">À propos</h2>
+      </div>
+      <div class="about-layout">
+        <p class="reveal">Étudiant en Licence 2 IA Appliquée à Swiss UMEF University Dakar après une Licence 1 Big Data au Dakar Institute of Technology (DIT) et un tronc commun d'ingénierie à l'UKAG (Conakry). Passionné par l'Intelligence Artificielle, la Data Analysis et la création de solutions numériques concrètes, j'allie compétences analytiques (Python, SQL, Power BI, AWS) et développement rapide d'applications web assisté par l'IA.</p>
+        <ul class="stats reveal">
+          <li><strong>9</strong><span>projets publiés</span></li>
+          <li><strong>2</strong><span>podiums</span></li>
+          <li><strong>12</strong><span>certificats et attestations</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="distinctions" class="section" aria-labelledby="awards-title">
+      <div class="section__intro reveal">
+        <p class="eyebrow">02 · Distinctions</p>
+        <h2 id="awards-title">Distinctions et leadership</h2>
+      </div>
+
+      <article class="award reveal">
+        <figure class="photo-print photo-print--gold">
+          <button class="shot" type="button" data-lightbox data-caption="Trophée du 3e prix, Hackathon 2026 du DIT" aria-label="Agrandir le trophée du Hackathon DIT">
+            <img src="Image/Troph%C3%A9e_hackaton_Dit.jpg" width="1920" height="2560" alt="Trophée en verre du 3e prix du Hackathon 2026 du Dakar Institute of Technology, avec son socle noir." loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <div class="award__body">
+          <p class="gold-tag">3e prix</p>
+          <h3>Hackathon 2026 du Dakar Institute of Technology</h3>
+          <p>Projet NutriSénégal, sur la lutte contre la malnutrition infantile. Podium en équipe avec Desmond Batchi, Aïda Thiam et Jean Fransnel Ebata : dépistage OMS, alertes SMS en français et en wolof, cartographie prédictive.</p>
+          <a class="btn btn-line" href="Certificats/Attestation%20Hackathon%20DIT%20-%20Oumar%20Keita.pdf" target="_blank" rel="noopener noreferrer">Voir le certificat</a>
+        </div>
+      </article>
+
+      <article class="award award--reverse reveal">
+        <figure class="photo-print">
+          <button class="shot" type="button" data-lightbox data-caption="Photo de groupe du bootcamp UMEF, visages floutés" aria-label="Agrandir la photo du bootcamp GalsenAI">
+            <img src="Image/Image_bootcamp_umef.jpg" width="1312" height="761" alt="Photo de groupe liée au bootcamp UMEF AI et au programme GalsenAI. Les visages sont floutés." loading="lazy" decoding="async">
+          </button>
+        </figure>
+        <div class="award__body">
+          <p class="gold-tag">3e place</p>
+          <h3>UMEF AI Bootcamp · GalsenAI Ambassador Program</h3>
+          <p>Projet de prédiction et de dépistage du diabète, à Swiss UMEF University. Distinction au Demo Day pour la rigueur du pipeline (valeurs manquantes cachées, arbitrage rappel/précision) et le déploiement Streamlit.</p>
+          <a class="btn btn-line" href="Certificats/Certificat%20bootcamp%20Galsen%20AI.pdf" target="_blank" rel="noopener noreferrer">Voir le certificat</a>
+        </div>
+      </article>
+
+      <article class="award award--leadership reveal">
+        <div class="award__body">
+          <p class="gold-tag">2025-2026</p>
+          <h3>Vice-président du Club Leadership, DIT</h3>
+          <p>Vie étudiante, organisation d'événements, prise de parole en public et accompagnement des étudiants.</p>
+        </div>
+        <div class="carousel" data-carousel>
+          <p id="leadership-status" class="visually-hidden" aria-live="polite"></p>
+          <div class="carousel__viewport">
+            <figure class="carousel__slide is-active">
+              <button class="shot" type="button" data-lightbox data-caption="Club Leadership du DIT, photo 1" aria-label="Agrandir la première photo du Club Leadership">
+                <img src="Image/Image_club_leadership1.jpeg" width="1344" height="756" alt="Oumar Keïta, à gauche, avec des membres du Club Leadership du DIT. Les autres visages sont floutés." loading="lazy" decoding="async">
+              </button>
+            </figure>
+            <figure class="carousel__slide">
+              <button class="shot" type="button" data-lightbox data-caption="Club Leadership du DIT, photo 2" aria-label="Agrandir la deuxième photo du Club Leadership">
+                <img src="Image/Image_club_leadership_2.jpeg" width="1344" height="756" alt="Membres du Club Leadership du Dakar Institute of Technology. Les visages sont floutés." loading="lazy" decoding="async">
+              </button>
+            </figure>
+          </div>
+          <div class="carousel__controls" hidden>
+            <button type="button" data-carousel-prev aria-label="Photo précédente">Précédente</button>
+            <p class="carousel__count" aria-hidden="true">1 / 2</p>
+            <button type="button" data-carousel-next aria-label="Photo suivante">Suivante</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section id="competences" class="section" aria-labelledby="skills-title">
+      <div class="section__intro reveal">
+        <p class="eyebrow">03</p>
+        <h2 id="skills-title">Compétences</h2>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card reveal">
+          <h3>Data Science et IA</h3>
+          <ul class="badges">
+            <li>Python</li>
+            <li>NumPy</li>
+            <li>Pandas</li>
+            <li>Scikit-learn</li>
+            <li>Matplotlib</li>
+            <li>Seaborn</li>
+            <li>Machine Learning</li>
+            <li>EDA</li>
+            <li>Jupyter</li>
+            <li>Initiation au Deep Learning</li>
+            <li>Analyse et nettoyage avec R</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>BI et bases de données</h3>
+          <ul class="badges">
+            <li>Power BI</li>
+            <li>DAX</li>
+            <li>Power Query</li>
+            <li>Excel avancé</li>
+            <li>TCD</li>
+            <li>Automatisation Excel</li>
+            <li>SQL</li>
+            <li>MERISE</li>
+            <li>PowerAMC</li>
+            <li>Microsoft Access</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Cloud et sécurité</h3>
+          <ul class="badges">
+            <li>AWS IAM</li>
+            <li>VPC</li>
+            <li>EC2</li>
+            <li>S3</li>
+            <li>RDS MySQL</li>
+            <li>DynamoDB</li>
+            <li>ElastiCache</li>
+            <li>Glue</li>
+            <li>Athena</li>
+            <li>QuickSight</li>
+            <li>Gouvernance des données</li>
+            <li>Sécurité des données</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Développement web et apps</h3>
+          <ul class="badges">
+            <li>Flask</li>
+            <li>FastAPI</li>
+            <li>HTML / CSS</li>
+            <li>JavaScript (en cours)</li>
+            <li>PWA</li>
+            <li>GitHub Pages</li>
+            <li>Render</li>
+            <li>Streamlit Cloud</li>
+            <li>Langage C</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Systèmes</h3>
+          <ul class="badges">
+            <li>Initiation à Linux</li>
+          </ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Langues</h3>
+          <ul class="badges">
+            <li>Français courant</li>
+            <li>Malinké maternel</li>
+            <li>Anglais intermédiaire</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projets" class="section" aria-labelledby="projects-title">
+      <div class="section__intro reveal">
+        <p class="eyebrow">04</p>
+        <h2 id="projects-title">Projets</h2>
+      </div>
+      <div class="filters reveal" role="group" aria-label="Filtrer les projets">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Tout</button>
+        <button type="button" class="filter" data-filter="data" aria-pressed="false">IA &amp; Data</button>
+        <button type="button" class="filter" data-filter="web" aria-pressed="false">Web &amp; Apps</button>
+        <button type="button" class="filter" data-filter="cloud" aria-pressed="false">Cloud &amp; BI</button>
+      </div>
+      <p id="project-status" class="visually-hidden" aria-live="polite"></p>
+      <div id="project-grid" class="card-grid"></div>
+      <noscript><p>Activez JavaScript pour afficher les neuf projets et leurs liens.</p></noscript>
+    </section>
+
+    <section id="certificats" class="section" aria-labelledby="certs-title">
+      <div class="section__intro reveal">
+        <p class="eyebrow">05</p>
+        <h2 id="certs-title">Certificats et attestations</h2>
+        <p>Chaque PDF s'ouvre dans un nouvel onglet. Le document du bootcamp GalsenAI est une attestation de participation : le podium est décrit dans les distinctions.</p>
+      </div>
+      <div class="filters reveal" role="group" aria-label="Filtrer les certificats">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Tout</button>
+        <button type="button" class="filter" data-filter="data" aria-pressed="false">Data &amp; IA</button>
+        <button type="button" class="filter" data-filter="prog" aria-pressed="false">Programmation</button>
+        <button type="button" class="filter" data-filter="db" aria-pressed="false">Bases de données</button>
+        <button type="button" class="filter" data-filter="sys" aria-pressed="false">Systèmes</button>
+        <button type="button" class="filter" data-filter="award" aria-pressed="false">Distinctions</button>
+      </div>
+      <p id="certificate-status" class="visually-hidden" aria-live="polite"></p>
+      <div id="certificate-grid" class="card-grid"></div>
+      <noscript><p>Activez JavaScript pour afficher les certificats. Les PDF sont dans le dossier Certificats.</p></noscript>
+    </section>
+
+    <section id="parcours" class="section" aria-labelledby="path-title">
+      <div class="section__intro reveal">
+        <p class="eyebrow">06</p>
+        <h2 id="path-title">Parcours académique</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <h3>UKAG, Conakry</h3>
+          <p>Tronc commun d'ingénierie.</p>
+        </li>
+        <li class="reveal">
+          <h3>Dakar Institute of Technology</h3>
+          <p>Licence 1 Big Data. Vice-président du Club Leadership en 2025-2026. Troisième prix du Hackathon 2026 avec NutriSénégal.</p>
+        </li>
+        <li class="reveal">
+          <h3>Swiss UMEF University, Dakar</h3>
+          <p>Licence 2 Intelligence Artificielle Appliquée, en cours. Troisième place au bootcamp IA du GalsenAI Ambassador Program, avec un projet de prédiction du diabète.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="section__intro reveal">
+        <p class="eyebrow">07</p>
+        <h2 id="contact-title">Contact</h2>
+      </div>
+      <ul class="contact-list reveal">
+        <li>
+          <span>Email</span>
+          <a href="mailto:ramuokeita@gmail.com">ramuokeita@gmail.com</a>
+        </li>
+        <li>
+          <span>Téléphone</span>
+          <a href="tel:+224669595903">+224 669 59 59 03</a>
+        </li>
+        <li>
+          <span>WhatsApp</span>
+          <a href="https://wa.me/224669595903" target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp</a>
+        </li>
+        <li>
+          <span>LinkedIn</span>
+          <a href="https://www.linkedin.com/in/oumar-keita-566a64339/" target="_blank" rel="noopener noreferrer">oumar-keita-566a64339</a>
+        </li>
+        <li>
+          <span>GitHub</span>
+          <a href="https://github.com/Ramuo224" target="_blank" rel="noopener noreferrer">github.com/Ramuo224</a>
+        </li>
+        <li>
+          <span>Localisation</span>
+          <strong>Dakar, Sénégal</strong>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Oumar Keïta · Dakar, Sénégal</p>
+    <p><a href="#accueil">Retour en haut</a></p>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/224669595903" target="_blank" rel="noopener noreferrer" aria-label="Écrire à Oumar Keïta sur WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.4a10 10 0 0 0 4.65 1.18h.01c5.46 0 9.89-4.4 9.89-9.84C21.94 6.4 17.5 2 12.04 2zm5.76 14.15c-.24.68-1.4 1.3-1.94 1.38-.5.07-1.12.1-1.81-.11-.41-.13-.95-.31-1.64-.61-2.88-1.25-4.76-4.15-4.9-4.34-.14-.2-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.24-.28.64-.41 1.02-.41.12 0 .23 0 .33.01.3.01.45.03.65.5.24.58.82 2 .89 2.15.07.14.12.32.02.51-.09.2-.14.32-.28.49-.14.17-.29.37-.42.5-.14.13-.28.28-.12.54.16.26.7 1.15 1.5 1.86 1.03.92 1.9 1.2 2.17 1.34.27.13.42.11.58-.07.16-.17.67-.78.85-1.05.18-.26.36-.22.6-.13.24.09 1.53.72 1.79.85.26.13.44.2.5.31.07.11.07.64-.17 1.32z"/></svg>
+  </a>
+
+  <dialog id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__panel">
+      <div class="lightbox__bar">
+        <p id="lightbox-title"></p>
+        <button id="lightbox-close" type="button">Fermer</button>
+      </div>
+      <div class="lightbox__stage" id="lightbox-stage">
+        <img id="lightbox-img" alt="">
+      </div>
+      <div class="lightbox__tools">
+        <button id="lightbox-prev" type="button">Précédent</button>
+        <button id="zoom-out" type="button">Zoom −</button>
+        <button id="zoom-reset" type="button">Réinitialiser</button>
+        <button id="zoom-in" type="button">Zoom +</button>
+        <button id="lightbox-next" type="button">Suivant</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
